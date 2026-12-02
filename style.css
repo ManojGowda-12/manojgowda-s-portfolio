@@ -1,90 +1,6 @@
-/* General settings */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: 'Segoe UI', Arial, sans-serif;
-    background: #0b1120;
-    color: #ffffff;
-    line-height: 1.7;
-    padding: 50px 8%;
-}
-
-/* Main heading */
-h1 {
-    font-size: clamp(36px, 6vw, 60px);
-    color: #60a5fa;
-    margin-bottom: 10px;
-    text-align: center;
-}
-
-/* Section headings */
-h2 {
-    font-size: 25px;
-    color: #a78bfa;
-    margin-top: 35px;
-    margin-bottom: 12px;
-    border-bottom: 1px solid #26334d;
-    padding-bottom: 8px;
-}
-
-/* Paragraphs */
-p {
-    color: #cbd5e1;
-    font-size: 17px;
-    margin-bottom: 15px;
-}
-
-/* First introduction */
-h1 + h2 {
-    text-align: center;
-    border: none;
-    margin-top: 0;
-    color: #e2e8f0;
-}
-
-/* Content spacing */
-body > p {
-    background: #151f33;
-    padding: 18px;
-    border-radius: 12px;
-    margin-top: 12px;
-}
-
-/* Hover effect */
-body > p:hover {
-    background: #1e2b45;
-    transition: 0.3s ease;
-}
-
-/* Mobile responsive design */
-@media (max-width: 600px) {
-    body {
-        padding: 30px 6%;
-    }
-
-    h1 {
-        font-size: 36px;
-    }
-
-    h2 {
-        font-size: 22px;
-    }
-
-    p {
-        font-size: 15px;
-    }
-}
-/* =================================
-   GLASSMORPHISM PORTFOLIO
-================================= */
+/* =====================================
+   MANOJ GOWDA S - GLASSMORPHISM PORTFOLIO
+===================================== */
 
 /* Basic Reset */
 * {
@@ -213,12 +129,10 @@ nav a:hover {
     display: inline-block;
     padding: 13px 28px;
     border-radius: 30px;
-
     background: linear-gradient(135deg, #38bdf8, #6366f1);
     color: white;
     text-decoration: none;
     font-weight: bold;
-
     transition: 0.3s;
 }
 
@@ -227,7 +141,7 @@ nav a:hover {
     box-shadow: 0 8px 25px rgba(56, 189, 248, 0.35);
 }
 
-/* General Sections */
+/* Sections */
 .section {
     padding: 65px 8%;
 }
@@ -304,6 +218,11 @@ nav a:hover {
 .education-content {
     text-align: center;
     padding: 20px;
+}
+
+.education-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
 }
 
 .education-content h3 {
@@ -413,7 +332,7 @@ footer {
     }
 }
 
-/* Reduced motion accessibility */
+/* Accessibility */
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
