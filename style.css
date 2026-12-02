@@ -1,8 +1,9 @@
-/* =====================================
+/* =========================================
    MANOJ GOWDA S - GLASSMORPHISM PORTFOLIO
-===================================== */
+========================================= */
 
-/* Basic Reset */
+/* BASIC RESET */
+
 * {
     margin: 0;
     padding: 0;
@@ -25,21 +26,28 @@ body {
     background-attachment: fixed;
 }
 
-/* Glass Effect */
+
+/* GLASS EFFECT */
+
 .glass {
     background: rgba(255, 255, 255, 0.10);
     border: 1px solid rgba(255, 255, 255, 0.22);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
+
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.20);
+
     border-radius: 20px;
 }
 
-/* Navigation */
+
+/* NAVIGATION */
+
 .navbar {
     position: sticky;
     top: 15px;
     z-index: 100;
+
     width: 90%;
     margin: 15px auto;
     padding: 15px 30px;
@@ -47,6 +55,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
+
     gap: 15px;
     flex-wrap: wrap;
 }
@@ -80,12 +89,16 @@ nav a:hover {
     color: #7dd3fc;
 }
 
-/* Home Section */
+
+/* HOME SECTION */
+
 .hero {
     min-height: 85vh;
+
     display: flex;
     align-items: center;
     justify-content: center;
+
     padding: 60px 8%;
 }
 
@@ -93,6 +106,7 @@ nav a:hover {
     max-width: 850px;
     padding: 55px;
     text-align: center;
+
     animation: appear 1s ease;
 }
 
@@ -124,24 +138,34 @@ nav a:hover {
     margin: 20px auto 30px;
 }
 
-/* Buttons */
+
+/* BUTTON */
+
 .btn {
     display: inline-block;
+
     padding: 13px 28px;
     border-radius: 30px;
+
     background: linear-gradient(135deg, #38bdf8, #6366f1);
+
     color: white;
     text-decoration: none;
     font-weight: bold;
+
     transition: 0.3s;
 }
 
 .btn:hover {
     transform: translateY(-4px);
-    box-shadow: 0 8px 25px rgba(56, 189, 248, 0.35);
+
+    box-shadow:
+        0 8px 25px rgba(56, 189, 248, 0.35);
 }
 
-/* Sections */
+
+/* SECTIONS */
+
 .section {
     padding: 65px 8%;
 }
@@ -164,7 +188,9 @@ nav a:hover {
     text-align: center;
 }
 
-/* Cards */
+
+/* SKILLS AND PROJECT CARDS */
+
 .card-container {
     display: flex;
     justify-content: center;
@@ -175,14 +201,18 @@ nav a:hover {
 .card {
     flex: 1 1 220px;
     max-width: 350px;
+
     padding: 30px;
     text-align: center;
+
     transition: 0.35s ease;
 }
 
 .card:hover {
     transform: translateY(-10px);
+
     background: rgba(255, 255, 255, 0.17);
+
     border-color: rgba(125, 211, 252, 0.65);
 }
 
@@ -202,19 +232,28 @@ nav a:hover {
     font-size: 15px;
 }
 
-/* Project Tags */
+
+/* PROJECT TAGS */
+
 .project-tag {
     display: inline-block;
+
     margin-top: 18px;
     padding: 5px 15px;
+
     border-radius: 20px;
+
     background: rgba(56, 189, 248, 0.20);
+
     border: 1px solid rgba(125, 211, 252, 0.4);
+
     color: #bae6fd;
     font-size: 13px;
 }
 
-/* Education */
+
+/* EDUCATION */
+
 .education-content {
     text-align: center;
     padding: 20px;
@@ -234,22 +273,30 @@ nav a:hover {
     color: #e2e8f0;
 }
 
-/* Contact */
+
+/* CONTACT */
+
 .contact-links {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: 15px;
+
     margin-top: 25px;
 }
 
 .contact-links a {
     color: white;
     text-decoration: none;
+
     padding: 12px 22px;
+
     border: 1px solid rgba(255, 255, 255, 0.35);
+
     background: rgba(255, 255, 255, 0.10);
+
     border-radius: 12px;
+
     transition: 0.3s;
 }
 
@@ -258,17 +305,26 @@ nav a:hover {
     transform: translateY(-3px);
 }
 
-/* Footer */
+
+/* FOOTER */
+
 footer {
     text-align: center;
+
     padding: 30px 15px;
+
     color: #cbd5e1;
+
     background: rgba(0, 0, 0, 0.15);
+
     margin-top: 30px;
 }
 
-/* Animation */
+
+/* ANIMATION */
+
 @keyframes appear {
+
     from {
         opacity: 0;
         transform: translateY(25px);
@@ -278,9 +334,12 @@ footer {
         opacity: 1;
         transform: translateY(0);
     }
+
 }
 
-/* Mobile Responsive */
+
+/* MOBILE RESPONSIVE */
+
 @media (max-width: 700px) {
 
     .navbar {
@@ -330,10 +389,14 @@ footer {
     .card {
         flex-basis: 100%;
     }
+
 }
 
-/* Accessibility */
+
+/* ACCESSIBILITY */
+
 @media (prefers-reduced-motion: reduce) {
+
     *,
     *::before,
     *::after {
@@ -341,4 +404,5 @@ footer {
         animation: none !important;
         transition: none !important;
     }
+
 }
