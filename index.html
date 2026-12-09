@@ -6,128 +6,118 @@
     <title>Manoj Gowda S | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <header>
-        <nav>
-            <h2 class="logo">Manoj.</h2>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+<header>
+    <nav>
+        <h2>Manoj Gowda</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
 
-    <section id="home" class="hero">
-        <div class="hero-content">
+<!-- HOME -->
+<section id="home">
+    <div class="profile-container">
+        <img src="profile_small.png"
+             alt="Manoj Gowda Profile Photo"
+             class="profile-photo">
+    </div>
 
-            <div class="profile-container">
-                <img src="profile_small.png"
-                     alt="Manoj Gowda Profile Photo"
-                     class="profile-photo">
-            </div>
+    <h1>Hello, I'm <span>Manoj Gowda S</span></h1>
+    <p>First Year Information Science and Engineering Student</p>
+    <p>Interested in Technology, Programming and Innovation.</p>
+</section>
 
-            <h1>Hello, I'm <span>Manoj Gowda S</span></h1>
-            <h2>Information Science and Engineering Student</h2>
+<!-- MAIN CONTENT GRID -->
+<main class="content-grid">
 
-            <p>
-                Welcome to my personal portfolio.
-                I am passionate about technology, programming
-                and developing innovative projects.
-            </p>
-
-            <a href="#about" class="btn">Explore More</a>
-        </div>
-    </section>
-
-    <section id="about" class="section">
+    <!-- ABOUT -->
+    <section id="about" class="content-card">
         <h2>About Me</h2>
-        <div class="glass-card">
-            <p>
-                I am Manoj Gowda S, a first-year Information Science
-                and Engineering student. I am interested in technology,
-                web development, programming and artificial intelligence.
-                I enjoy learning new skills and working on innovative
-                projects to improve my technical knowledge.
-            </p>
-        </div>
+        <p>
+            I am Manoj Gowda S, a first-year Information Science
+            and Engineering student. I am passionate about
+            technology, programming and learning new skills.
+            I enjoy exploring new technologies and developing
+            innovative projects.
+        </p>
     </section>
 
-    <section id="skills" class="section">
+    <!-- SKILLS -->
+    <section id="skills" class="content-card">
         <h2>My Skills</h2>
-
-        <div class="grid">
-            <div class="glass-card">HTML</div>
-            <div class="glass-card">CSS</div>
-            <div class="glass-card">Programming</div>
-            <div class="glass-card">ESP32</div>
-            <div class="glass-card">Problem Solving</div>
-            <div class="glass-card">Teamwork</div>
+        <div class="skills-container">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">Programming</div>
+            <div class="skill">ESP32</div>
         </div>
     </section>
 
-    <section id="projects" class="section">
+    <!-- PROJECTS -->
+    <section id="projects" class="content-card">
         <h2>My Projects</h2>
 
-        <div class="grid">
-            <div class="glass-card">
-                <h3>AI-Based Smart Traffic Management System</h3>
-                <p>
-                    A smart traffic management project using ESP32
-                    to improve traffic flow through intelligent
-                    traffic signal control.
-                </p>
-                <span class="status">In Development</span>
-            </div>
+        <div class="project">
+            <h3>AI-Based Smart Traffic Management System</h3>
+            <p>
+                A smart traffic management project using ESP32
+                and AI concepts to improve traffic flow.
+            </p>
+            <p><strong>Status:</strong> In Development</p>
+        </div>
 
-            <div class="glass-card">
-                <h3>Personal Portfolio Website</h3>
-                <p>
-                    A personal portfolio website created using
-                    HTML and CSS to showcase my skills, education
-                    and projects.
-                </p>
-            </div>
+        <div class="project">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                A personal website created using HTML and CSS
+                to showcase my skills, education and projects.
+            </p>
         </div>
     </section>
 
-    <section id="education" class="section">
+    <!-- EDUCATION -->
+    <section id="education" class="content-card">
         <h2>Education</h2>
-
-        <div class="glass-card">
-            <h3>BGS College of Engineering and Technology</h3>
-            <p>Mahalakshmipuram, Bengaluru, Karnataka</p>
-            <p>Course: Information Science and Engineering</p>
-            <p>Year: 1st Year</p>
-        </div>
+        <h3>BGS College of Engineering and Technology</h3>
+        <p>Mahalakshmipuram, Bengaluru, Karnataka</p>
+        <p>Information Science and Engineering</p>
+        <p>First Year</p>
     </section>
 
-    <section id="contact" class="section">
+    <!-- CONTACT -->
+    <section id="contact" class="content-card contact-card">
         <h2>Contact Me</h2>
 
-        <div class="glass-card">
-            <p>Email:
-                <a href="mailto:manojgowda.30082008@gmail.com">
-                    manojgowda.30082008@gmail.com
-                </a>
-            </p>
+        <p>
+            Email:
+            <a href="mailto:manojgowda.30082008@gmail.com">
+                manojgowda.30082008@gmail.com
+            </a>
+        </p>
 
-            <p>GitHub:
-                <a href="https://github.com/ManojGowda-12"
-                   target="_blank">
-                    ManojGowda-12
-                </a>
-            </p>
-        </div>
+        <p>
+            GitHub:
+            <a href="https://github.com/ManojGowda-12"
+               target="_blank">
+                ManojGowda-12
+            </a>
+        </p>
     </section>
 
-    <footer>
-        <p>© 2026 Manoj Gowda S | All Rights Reserved</p>
-    </footer>
+</main>
+
+<footer>
+    <p>© 2026 Manoj Gowda S. All Rights Reserved.</p>
+</footer>
 
 </body>
 </html>
