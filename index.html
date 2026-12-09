@@ -1,247 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Manoj Gowda S | Portfolio</title>
-
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    color: white;
-    background: linear-gradient(135deg, #080b25, #171044, #172b55);
-    background-attachment: fixed;
-    line-height: 1.6;
-}
-
-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 8%;
-    background: rgba(255,255,255,0.06);
-    backdrop-filter: blur(15px);
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
-}
-
-.logo {
-    font-size: 24px;
-    font-weight: bold;
-    color: #a78bfa;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin-left: 20px;
-    font-size: 14px;
-    transition: 0.3s;
-}
-
-nav a:hover {
-    color: #a78bfa;
-}
-
-section {
-    padding: 80px 10%;
-    scroll-margin-top: 75px;
-}
-
-.hero {
-    min-height: 90vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-}
-
-.profile-container {
-    margin-bottom: 25px;
-}
-
-.profile-photo {
-    width: 200px;
-    height: 200px;
-    border-radius: 50%;
-    object-fit: cover;
-    object-position: center 30%;
-    border: 4px solid #8b5cf6;
-    box-shadow: 0 0 20px #6366f1,
-                0 0 40px rgba(139,92,246,0.5);
-    transition: 0.3s;
-}
-
-.profile-photo:hover {
-    transform: scale(1.05);
-}
-
-.hero h1 {
-    font-size: 45px;
-    margin-bottom: 10px;
-}
-
-.hero h1 span {
-    color: #a78bfa;
-}
-
-.hero p {
-    color: #d1d5db;
-    font-size: 18px;
-    margin-bottom: 25px;
-}
-
-.btn {
-    display: inline-block;
-    padding: 12px 25px;
-    background: linear-gradient(90deg, #6366f1, #a855f7);
-    color: white;
-    border-radius: 30px;
-    text-decoration: none;
-    font-weight: bold;
-    transition: 0.3s;
-}
-
-.btn:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 0 20px #8b5cf6;
-}
-
-.glass {
-    background: rgba(255,255,255,0.08);
-    backdrop-filter: blur(15px);
-    border: 1px solid rgba(255,255,255,0.15);
-    border-radius: 18px;
-    padding: 30px;
-    margin-bottom: 25px;
-    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
-    transition: 0.3s;
-}
-
-.glass:hover {
-    transform: translateY(-5px);
-    border-color: #8b5cf6;
-}
-
-h2 {
-    color: #a78bfa;
-    font-size: 30px;
-    margin-bottom: 25px;
-    text-align: center;
-}
-
-h3 {
-    color: #c4b5fd;
-    margin-bottom: 10px;
-}
-
-p {
-    color: #e5e7eb;
-}
-
-.skills-container,
-.projects-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
-}
-
-.skill {
-    text-align: center;
-    font-weight: bold;
-}
-
-.skill-icon {
-    font-size: 30px;
-    margin-bottom: 10px;
-}
-
-.project-card p {
-    margin-bottom: 10px;
-}
-
-.education-card {
-    text-align: center;
-}
-
-.contact-card {
-    text-align: center;
-}
-
-.contact-card a {
-    color: #c4b5fd;
-    text-decoration: none;
-}
-
-.contact-card a:hover {
-    text-decoration: underline;
-}
-
-footer {
-    text-align: center;
-    padding: 25px;
-    background: rgba(0,0,0,0.2);
-    color: #d1d5db;
-}
-
-@media (max-width: 750px) {
-    header {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    nav {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px;
-    }
-
-    nav a {
-        margin: 0;
-        font-size: 13px;
-    }
-
-    section {
-        padding: 60px 6%;
-    }
-
-    .hero h1 {
-        font-size: 32px;
-    }
-
-    .hero p {
-        font-size: 16px;
-    }
-
-    .profile-photo {
-        width: 170px;
-        height: 170px;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-        scroll-behavior: auto !important;
-        transition: none !important;
-    }
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manoj Gowda S | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<!-- NAVIGATION -->
+<!-- Navigation -->
 <header>
     <div class="logo">Manoj Portfolio</div>
 
@@ -255,12 +23,12 @@ footer {
     </nav>
 </header>
 
-<!-- HOME -->
+<!-- Home Section -->
 <section class="hero" id="home">
 
     <div class="profile-container">
         <img src="profile_small.png"
-             alt="Manoj Gowda profile photo"
+             alt="Manoj Gowda Profile Photo"
              class="profile-photo">
     </div>
 
@@ -274,12 +42,13 @@ footer {
 
 </section>
 
-<!-- ABOUT -->
+<!-- About Section -->
 <section id="about">
 
     <h2>About Me</h2>
 
     <div class="glass">
+
         <p>
             Hello! My name is Manoj Gowda S. I am a first-year
             Information Science and Engineering student at BGS
@@ -300,11 +69,12 @@ footer {
             My goal is to improve my technical knowledge and
             become a skilled engineer.
         </p>
+
     </div>
 
 </section>
 
-<!-- SKILLS -->
+<!-- Skills Section -->
 <section id="skills">
 
     <h2>My Skills</h2>
@@ -339,7 +109,7 @@ footer {
 
 </section>
 
-<!-- PROJECTS -->
+<!-- Projects Section -->
 <section id="projects">
 
     <h2>My Projects</h2>
@@ -347,6 +117,7 @@ footer {
     <div class="projects-container">
 
         <div class="glass project-card">
+
             <h3>AI-Based Smart Traffic Management System</h3>
 
             <p>
@@ -354,9 +125,11 @@ footer {
                 using AI and ESP32 to improve traffic management
                 and signal control.
             </p>
+
         </div>
 
         <div class="glass project-card">
+
             <h3>Personal Portfolio Website</h3>
 
             <p>
@@ -364,13 +137,14 @@ footer {
                 to showcase my introduction, skills, education
                 and projects.
             </p>
+
         </div>
 
     </div>
 
 </section>
 
-<!-- EDUCATION -->
+<!-- Education Section -->
 <section id="education">
 
     <h2>Education</h2>
@@ -383,15 +157,20 @@ footer {
 
         <br>
 
-        <p><strong>Course:</strong> Information Science and Engineering</p>
+        <p>
+            <strong>Course:</strong>
+            Information Science and Engineering
+        </p>
 
-        <p><strong>Year:</strong> 1st Year</p>
+        <p>
+            <strong>Year:</strong> 1st Year
+        </p>
 
     </div>
 
 </section>
 
-<!-- CONTACT -->
+<!-- Contact Section -->
 <section id="contact">
 
     <h2>Contact Me</h2>
@@ -422,7 +201,7 @@ footer {
 
 </section>
 
-<!-- FOOTER -->
+<!-- Footer -->
 <footer>
     <p>© 2026 Manoj Gowda S | Personal Portfolio</p>
 </footer>
